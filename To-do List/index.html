@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>To Do List</h2>
+        <p>Little Tasks, Big Progress</p>
+        <form id="add-task-form" class="add-task-form">
+            <input type="text" placeholder="What do you need to do?" id="input-text">
+            <button class="add-btn" type="submit" id="add-btn">Add <span><i class="fa-solid fa-plus"></i></span></button>
+        </form>
+        <section class="tasks-section">
+            <div class="empty-state" id="empty-state">
+                <i class="fas fa-clipboard-list"></i>
+                <h3>No tasks yet</h3>
+            </div>
+            <ul class="lists" id="task-lists">
+                <!--Tasks would be added dynamically in javascript-->
+            </ul>
+            <div class="bottom-elements">
+                <p id="complete-total-tasks">
+                    
+                </p>
+                <button class="clear-btn" id="clear-btn">
+                    <i class="fa-solid fa-trash"></i>
+                    Clear
+                </button>
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

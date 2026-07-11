@@ -21,6 +21,7 @@ body{
     align-items: center;
     justify-content: center;
     animation: animate-background 10s infinite ease-in-out;
+    background-size: 400% 400%;
 }
 
 @keyframes animate-background{
