@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+label{
+    color: #656E7E;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+    appearance: textfield;
+}
+
+button{
+    border: none;
+}
+
+.container{
+    backdrop-filter: white;
+    width: 400px;
+    padding: 30px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.header-icon{
+    background-color: #675be0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.header-icon i{
+    color: white;
+}
+
+.grey-line{
+    width: 100%;
+    background-color: #CACED6;
+    height: 1px;
+    margin-bottom: 1rem;
+}
+
+.amount{
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+.amount p{
+    background-color: #F7F6F8;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.amount input{
+    padding: 5px;
+    width: 100%;
+    border: 1px solid #675be0;
+    appearance: text-field;
+    border-radius: 0 5px 5px 0;
+}
+
+.amount input:focus{
+    outline: none;
+    border-color: #675be0;
+    box-shadow: 0 0 0 1px #a29bf8;
+}
+
+.percentage-btns{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.percentage-btn{
+    padding: 8px 1rem 8px 1rem;
+    border: 1px solid #CACED6;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.percentage-btn:hover{
+    background-color: #675be0;
+    color: #ffff;
+}
+
+.percentage-btn.active{
+    background-color: #675be0;
+    color: white;
+}
+
+#custom-input {
+    display: none;
+    width: 70%;
+}
+
+.number-of-people{
+    display: flex;
+    gap: 5px;
+    margin-bottom: 1rem;
+}
+
+.number-of-people button{
+    background-color: #F1F2F5;
+    border-radius: 5px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.number-of-people input{
+    width: 100%;
+    text-align: center;
+    padding: 5px;
+    border: 1px solid #675be0;
+    border-radius: 5px;
+}
+
+.number-of-people input:focus{
+    outline: none;
+    box-shadow: 0 0 0 1px #a29bf8;
+}
+
+.footer{
+    background-color: #F2F0FC;
+    border: 1px solid #675be0;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.tip-amount{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.tip-amount p{
+    color: #675be0;
+    font-weight: 700;
+}
+
+.purple-line{
+    background-color: #675be0;
+    width: 100%;
+    height: 1px;
+    margin-bottom: 1rem;
+}
+
+.total-amount{
+    display: flex;
+    justify-content: space-between;
+}
+
+.total-amount p{
+    color: #675be0;
+    font-weight: 700;
+}
+
+.calc-btn{
+    width: 100%;
+    background-color: #675be0;
+    padding: 8px 0 8px 0;
+    border-radius: 10px;
+    color: #ffff;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.calc-btn:hover{
+    background-color: #a29bf8;
+}

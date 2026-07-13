@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rock, Paper, Or Scissors</h1>
+        <p>A steam-powered bot has challenged you to a game. Rock beats scissors, scissors beats paper, paper beats rock.</p>
+        <div class="score-board">
+            <h2>Scoreboard</h2>
+            <div class="scores">
+                <div class="score">
+                    <h3 id="player-score">0</h3>
+                    <p>You</p>
+                </div>
+                <div class="score">
+                    <h3 id="bot-score">0</h3>
+                    <p>Bot</p>
+                </div>
+            </div>
+        </div>
+        <div class="game-info">
+            <p id="player-choice">You chose: -</p>
+            <p id="computer-choice">Bot chose: -</p>
+            <p id="result"></p>
+        </div>
+        <p id="result"></p>
+        <h3 class="choice">Choose Wisely</h3>
+            <div class="choices">
+                <button class="choice-btn" id="rock">Rock</button>
+                <button class="choice-btn" id="paper">Paper</button>
+                <button class="choice-btn" id="scissors">Scissors</button>
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

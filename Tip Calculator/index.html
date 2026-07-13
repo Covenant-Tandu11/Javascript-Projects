@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Tip Calculator</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-icon">
+                <i class="fa-solid fa-calculator"></i>
+            </div>
+            <h2>Tip Calculator</h2>
+        </div>
+        <div class="grey-line"></div>
+        <label for="bill-amount">Bill Amount</label>
+        <div class="amount">
+            <div>
+                <p>$</p>
+            </div>
+            <input type="number" id="bill-amount" placeholder="0.00">
+        </div>
+        <label>Tip Percentage</label>
+        <div class="percentage-btns">
+            <button class="percentage-btn">5%</button>
+            <button class="percentage-btn">10%</button>
+            <button class="percentage-btn">15%</button>
+            <button class="percentage-btn">20%</button>
+            <button class="percentage-btn" id="custom-btn">Custom</button>
+            <input type="number" id="custom-input" placeholder="%">
+        </div>
+        <label for="number-of-people">Number Of People</label>
+        <div class="number-of-people">
+            <button id="minus-btn"><i class="fa-solid fa-minus"></i></button>
+            <input type="number" id="number-of-people" value="1" min="1">
+            <button id="add-btn"><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <div class="footer">
+            <div class="tip-amount">
+                <h3>Tip Amount</h3>
+                <p id="tip-amount">0.00</p>
+            </div>
+                <div class="purple-line"></div>
+            <div class="total-amount">
+                <h3>Total Amount</h3>
+                <p id="total-calc">0.00</p>
+            </div>
+        </div>
+        <button class="calc-btn">Calculate Tip</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
