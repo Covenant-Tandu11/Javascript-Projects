@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F6EC45;
+    font-family: 'Courier Prime', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+h1{
+    font-size: 2rem;
+    margin-bottom: .8rem;
+}
+
+p{
+    margin-bottom: .5rem;
+}
+
+.container{
+    width: 400px;
+    padding: 20px;
+}
+
+.input-section{
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+input[type = "number"]{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #FAF9A0;
+    border-radius: 5px;
+}
+
+input[type = "number"]:focus{
+    outline: none;
+    border: 2px solid blue;
+}
+
+button{
+    background-color: #A6DEFA;
+    padding: 0 10px 0 10px;
+    cursor: pointer;
+}
+
+.messages{
+    background-color: #FAF9A0;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    display: none;
+}
